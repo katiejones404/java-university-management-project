@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.BrowseClassesController">
+   <children>
+      <Pane prefHeight="75.0" prefWidth="600.0" style="-fx-background-color: #531013;">
+         <children>
+            <ImageView fitHeight="57.0" fitWidth="61.0" layoutX="8.0" layoutY="9.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@images/graduate-logo.png" />
+               </image>
+            </ImageView>
+            <Text fill="WHITE" layoutX="72.0" layoutY="45.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Browse Classes" wrappingWidth="404.76953125">
+               <font>
+                  <Font size="20.0" />
+               </font>
+            </Text>
+         </children>
+      </Pane>
+      <Pane prefHeight="327.0" prefWidth="600.0" style="-fx-background-color: #7c3e4b;">
+         <children>
+            <Pane layoutX="9.0" layoutY="9.0" prefHeight="309.0" prefWidth="582.0" style="-fx-background-color: #FFFFFF;">
+               <children>
+                  <Button layoutX="14.0" layoutY="261.0" mnemonicParsing="false" onAction="#btnReturn" prefHeight="34.0" prefWidth="70.0" style="-fx-background-color: #7c3e4b;" text="Back" textFill="WHITE">
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </Button>
+                  <ListView fx:id="listCourses" layoutX="41.0" layoutY="55.0" prefHeight="129.0" prefWidth="500.0" />
+                  <TextField fx:id="txtSearch" layoutX="41.0" layoutY="14.0" onKeyTyped="#searchTyped" prefHeight="25.0" prefWidth="500.0" promptText="Search courses..." />
+                  <Label fx:id="lblCourse" alignment="TOP_LEFT" layoutX="41.0" layoutY="199.0" prefHeight="48.0" prefWidth="500.0" textOverrun="CLIP" />
+               </children>
+            </Pane>
+         </children>
+      </Pane>
+   </children>
+</VBox>

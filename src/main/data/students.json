@@ -1,0 +1,113 @@
+[
+  {
+    "userId":"9345e0ad-bfe0-4ab1-b981-ec1d6e0c725c",
+    "firstName": "Nia",
+    "middleName": "Francis",
+    "lastName": "Sparacino",
+    "uscId": "fc92333c-143b-4162-abae-36a0ab54eee9",
+    "vipId": "XXXXXXXX",
+    "userName": "niafs",
+    "majorId": "8b6e42ed-4f60-4720-b97f-f576f8a9aaa5",
+    "advisor": "0eef0a3e-db13-429c-8693-b74cacfefe01",
+    "takenCourses": [
+      {
+        "courseId": "57eaa5d5-a439-43b1-87fc-2d3a4c0b9cd6",
+        "grade": "BP",
+        "semester": {
+          "season": "FALL",
+          "year": 2022
+        }
+      }
+    ],
+    "currentCourses": [
+      "39046cda-f913-4f9b-a002-f06e7c59f235",
+      "730005f1-113d-446e-865c-31b46dfbc924",
+      "684f6d78-9f42-4e22-b447-7b15782007b3",
+      "c30f5f36-fc9c-49d4-b5c4-baec9cc82194",
+      "f8b358bf-d69e-4aae-b10c-8dc98f1f651f"
+    ],
+    "notes":[
+      "Advised to take XXX, XXX for Spring 2025",
+      "Advised to take YYY, YYY for Fall 2024"
+    ]
+  },
+  {
+    "userId":"8d68a349-d050-47e6-b5fd-cbe03759a32d",
+    "firstName": "Brax",
+    "middleName": "Reno",
+    "lastName": "West",
+    "uscId": "4005c1f3-61a2-437e-a030-1d6e7fb231dd",
+    "vipId": "XXXXXXXX",
+    "userName": "brWest",
+    "majorId": "8b6e42ed-4f60-4720-b97f-f576f8a9aaa5",
+    "advisor": "3645b2e4-b9ca-49d1-a815-f7d30a97b5fa",
+    "takenCourses": [
+      {
+        "courseId": "3cca9c4e-a195-4759-a761-cfe09adb20b8",
+        "grade": "BP",
+        "semester": {
+          "season": "FALL",
+          "year": 2021
+        }
+      },
+      {
+        "courseId": "57eaa5d5-a439-43b1-87fc-2d3a4c0b9cd6",
+        "grade": "A",
+        "semester": {
+          "season": "FALL",
+          "year": 2021
+        }
+      }
+    ],
+    "currentCourses": [
+      "96ee564b-a12c-4fed-8f93-c7279db7a032",
+      "cecc9003-5bf5-4d17-b01d-895f24ea03a2",
+      "f9bc9ca2-9fe9-43eb-8444-2f0fc53da6c3",
+      "39046cda-f913-4f9b-a002-f06e7c59f235",
+      "d00df7d5-0c9d-4c63-9ea0-338e5e586cd7"
+    ],
+    "notes":[
+      
+    ]
+  },
+  {
+    "userId":"96a42780-e65c-4b7d-9cff-bfd6fc5d939d",
+    "firstName": "Tawnie",
+    "middleName": "Ellie",
+    "lastName": "Hill",
+    "uscId": "2422f33a-fa4f-402c-b092-9e0a3e6b3930",
+    "vipId": "XXXXXXXX",
+    "userName": "TEHill",
+    "majorId": "5ed4cf0e-aebd-410f-81a8-e61a86b499dd",
+    "advisor": null,
+    "takenCourses": [
+      {
+        "courseId": "2e2ebf3f-c4d3-4dae-956b-d8afa7fca627",
+        "grade": "A",
+        "semester": {
+          "season": "FALL",
+          "year": 2022
+        }
+      },
+      {
+        "courseId": "57eaa5d5-a439-43b1-87fc-2d3a4c0b9cd6",
+        "grade": "A",
+        "semester": {
+          "season": "FALL",
+          "year": 2023
+        }
+      }
+    ],
+    "currentCourses": [
+      "274f0d39-2889-48c6-8bef-ec460e958414",
+      "a442d36a-1afb-4864-83f7-e1bb46a29f6d",
+      "93c533e9-b50e-4557-b4da-9f31c0b4b839",
+      "730005f1-113d-446e-865c-31b46dfbc924",
+      "684f6d78-9f42-4e22-b447-7b15782007b3"
+    ],
+    "notes":[
+
+    ]
+    
+  }
+]

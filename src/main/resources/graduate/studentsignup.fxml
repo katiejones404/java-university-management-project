@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<?import javafx.scene.control.TextField?>
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.StudentSignUpController">
+   <children>
+      <Pane prefHeight="75.0" prefWidth="600.0" style="-fx-background-color: #531013;">
+         <children>
+            <ImageView fitHeight="57.0" fitWidth="61.0" layoutX="8.0" layoutY="9.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@images/graduate-logo.png" />
+               </image>
+            </ImageView>
+            <Text fill="WHITE" layoutX="72.0" layoutY="45.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Sign Up as Student" wrappingWidth="404.76953125">
+               <font>
+                  <Font size="20.0" />
+               </font>
+            </Text>
+         </children>
+      </Pane>
+      <Pane prefHeight="327.0" prefWidth="600.0" style="-fx-background-color: #7c3e4b;">
+         <children>
+            <Pane layoutX="9.0" layoutY="9.0" prefHeight="309.0" prefWidth="582.0" style="-fx-background-color: #FFFFFF;">
+               <children>
+                  <Button layoutX="461.0" layoutY="261.0" mnemonicParsing="false" onAction="#btnCreateAccount" prefHeight="34.0" prefWidth="107.0" style="-fx-background-color: #531013;" text="Create Account" textFill="WHITE">
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor></Button>
+                  <Button layoutX="14.0" layoutY="261.0" mnemonicParsing="false" onAction="#btnBackToPrimary" prefHeight="34.0" prefWidth="70.0" style="-fx-background-color: #7c3e4b;" text="Back" textFill="WHITE">
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor></Button>
+                  <Pane layoutX="14.0" layoutY="14.0" prefHeight="235.0" prefWidth="176.0" style="-fx-background-color: #531013;">
+                     <children>
+                        <TextField fx:id="firstName" layoutX="6.0" layoutY="50.0" prefHeight="26.0" prefWidth="164.0" promptText="Enter your first name..." />
+                        <TextField fx:id="middleName" layoutX="6.0" layoutY="102.0" prefHeight="26.0" prefWidth="163.0" promptText="Enter your middle name..." />
+                        <TextField fx:id="lastName" layoutX="7.0" layoutY="152.0" prefHeight="26.0" prefWidth="163.0" promptText="Enter your last name..." />
+                        <Pane prefHeight="26.0" prefWidth="176.0" style="-fx-background-color: E5E5E5;">
+                           <children>
+                              <Text layoutX="7.0" layoutY="18.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Personal Information" />
+                           </children>
+                        </Pane>
+                        <Text fill="WHITE" layoutX="7.0" layoutY="43.0" strokeType="OUTSIDE" strokeWidth="0.0" text="First Name" />
+                        <Text fill="WHITE" layoutX="7.0" layoutY="95.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Middle Name" />
+                        <Text fill="WHITE" layoutX="9.0" layoutY="145.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Last Name" />
+                     </children>
+                  </Pane>
+                  <Pane layoutX="203.0" layoutY="14.0" prefHeight="235.0" prefWidth="176.0" style="-fx-background-color: #531013;">
+                     <children>
+                        <TextField fx:id="uscID" layoutX="6.0" layoutY="50.0" prefHeight="26.0" prefWidth="164.0" promptText="Enter your USC ID..." />
+                        <TextField fx:id="vipID" layoutX="5.0" layoutY="102.0" prefHeight="26.0" prefWidth="165.0" promptText="Enter your VIP ID..." />
+                        <Pane prefHeight="26.0" prefWidth="176.0" style="-fx-background-color: E5E5E5;">
+                           <children>
+                              <Text layoutX="11.0" layoutY="18.0" strokeType="OUTSIDE" strokeWidth="0.0" text="USC Information" />
+                           </children>
+                        </Pane>
+                        <Text fill="WHITE" layoutX="7.0" layoutY="43.0" strokeType="OUTSIDE" strokeWidth="0.0" text="USC ID" />
+                        <Text fill="WHITE" layoutX="7.0" layoutY="96.0" strokeType="OUTSIDE" strokeWidth="0.0" text="VIP ID" />
+                        <Text fill="WHITE" layoutX="10.0" layoutY="147.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Major" />
+                        <ComboBox fx:id="major" layoutX="6.0" layoutY="151.0" prefWidth="163.0" />
+                     </children>
+                  </Pane>
+                  <Pane layoutX="391.0" layoutY="14.0" prefHeight="235.0" prefWidth="176.0" style="-fx-background-color: #531013;">
+                     <children>
+                        <TextField fx:id="username" layoutX="5.0" layoutY="48.0" prefHeight="26.0" prefWidth="164.0" promptText="Enter your username..." />
+                        <Pane prefHeight="26.0" prefWidth="176.0" style="-fx-background-color: E5E5E5;">
+                           <children>
+                              <Text layoutX="4.0" layoutY="17.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Account Information" />
+                           </children>
+                        </Pane>
+                        <Text fill="WHITE" layoutX="6.0" layoutY="41.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Username" />
+                        <TextField layoutX="5.0" layoutY="103.0" prefHeight="26.0" prefWidth="164.0" promptText="Enter your password..." />
+                        <Text fill="WHITE" layoutX="7.0" layoutY="95.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Password" />
+                     </children>
+                  </Pane>
+               </children>
+            </Pane>
+         </children>
+      </Pane>
+   </children>
+</VBox>

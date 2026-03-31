@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.PrimaryController">
+   <children>
+      <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="0.0" minWidth="0.0" prefHeight="400.0" prefWidth="282.0" scaleShape="false">
+         <children>
+            <Button layoutX="12.0" layoutY="174.0" mnemonicParsing="false" onAction="#btnLoginAdvisor" prefHeight="26.0" prefWidth="119.0" style="-fx-background-color: #641013;" text="Log in as Advisor" textFill="WHITE">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></Button>
+            <Button layoutX="137.0" layoutY="174.0" mnemonicParsing="false" onAction="#btnLoginStudent" prefHeight="26.0" prefWidth="119.0" style="-fx-background-color: #641013;" text="Log in as Student" textFill="WHITE">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></Button>
+            <TextField fx:id="txtUsername" layoutX="12.0" layoutY="110.0" prefHeight="26.0" prefWidth="243.0" promptText="Username" />
+            <Text layoutX="14.0" layoutY="98.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Login">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Text>
+            <Text layoutX="14.0" layoutY="261.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Sign Up">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Text>
+            <Button layoutX="11.0" layoutY="271.0" mnemonicParsing="false" onAction="#btnSignUpAdvisor" prefHeight="26.0" prefWidth="119.0" style="-fx-background-color: #641013;" text="Sign up as Advisor" textFill="WHITE">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></Button>
+            <Pane layoutX="-1.0" layoutY="-4.0" prefHeight="76.0" prefWidth="292.0" style="-fx-background-color: #531013;">
+               <children>
+                  <Text fill="WHITE" layoutX="12.0" layoutY="33.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Welcome to Gamecock Graduate!" wrappingWidth="227.90548076913262">
+                     <font>
+                        <Font size="20.0" />
+                     </font>
+                  </Text>
+               </children>
+            </Pane>
+            <Button layoutX="136.0" layoutY="271.0" mnemonicParsing="false" onAction="#btnSignUpStudent" prefHeight="26.0" prefWidth="120.0" style="-fx-background-color: #641013;" text="Sign up as Student" textFill="WHITE">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+            <Text layoutX="29.0" layoutY="343.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Graduating Gamecocks since 2024!" />
+            <Label fx:id="lblError" layoutX="11.0" layoutY="210.0" prefHeight="34.0" prefWidth="243.0" textFill="RED" />
+            <PasswordField fx:id="txtPassword" layoutX="11.0" layoutY="142.0" prefHeight="25.0" prefWidth="243.0" promptText="Password" />
+         </children>
+         <HBox.margin>
+            <Insets />
+         </HBox.margin></AnchorPane>
+    <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" pickOnBounds="false" prefHeight="400.0" prefWidth="326.0" style="-fx-background-color: #7c3e4b;">
+         <children>
+            <ImageView fitHeight="400.0" fitWidth="326.0" pickOnBounds="true">
+               <image>
+                  <Image url="@images/horseshoepic.jpg" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="268.0" fitWidth="274.0" layoutX="30.0" layoutY="47.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@images/graduate-logo.png" />
+               </image>
+            </ImageView>
+         </children></AnchorPane>
+  </children>
+</HBox>

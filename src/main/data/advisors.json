@@ -1,0 +1,15 @@
+[
+    {
+        "userId": "0eef0a3e-db13-429c-8693-b74cacfefe01",
+        "firstName": "Osbert",
+        "middleName": "Leon",
+        "lastName": "Odden",
+        "uscId": "226c3e82-a01a-4238-afcf-f45c233f5e16",
+        "vipId": "XXXXXXXX",
+        "userName": "OOdden",
+        "advisees": [
+            "96a42780-e65c-4b7d-9cff-bfd6fc5d939d",
+            "9345e0ad-bfe0-4ab1-b981-ec1d6e0c725c"
+        ]
+    }
+]
